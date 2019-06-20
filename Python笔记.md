@@ -38,6 +38,7 @@ python学习之Iterable和Iterator的区别
 https://blog.csdn.net/zoulonglong/article/details/80887244
 
 Iterable：由英文的命名规则知道，后缀是able的意思就是可怎么样的，因此iterable就是可迭代的意思。
+
 Iterator：由英文的命名规则知道，后缀是or或者er的都是指代名词，所以iterator的意思是迭代器。
 
 isinstance('abc', Iterable)
@@ -69,5 +70,7 @@ Python提供了很多函数式编程的特性，如：map、reduce、filter、so
 
 ### 8、Python中的各种推导式
 https://www.cnblogs.com/tkqasn/p/5977653.html
+
 https://www.cnblogs.com/loved/p/8671149.html
+
 
